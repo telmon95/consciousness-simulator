@@ -428,13 +428,14 @@ export default function TimelineView() {
                   {/* Hover Preview Card */}
                   {hoveredSession === session.id && (
                     <div
-                      className="fixed z-[70] border-2 border-indigo-400/90 rounded-lg shadow-2xl backdrop-blur-md pointer-events-none" style={{ backgroundColor: '#0f0f0f' }}
+                      className="fixed z-[70] border-2 border-indigo-400/90 rounded-lg shadow-2xl backdrop-blur-md pointer-events-none"
                       style={{
                         left: `${Math.min(hoverPosition.x + 20, window.innerWidth - 400)}px`,
                         top: `${Math.min(hoverPosition.y + 20, window.innerHeight - 300)}px`,
                         width: '380px',
                         maxHeight: '400px',
-                        overflowY: 'auto'
+                        overflowY: 'auto',
+                        backgroundColor: '#0f0f0f'
                       }}
                     >
                       <div className="p-4">

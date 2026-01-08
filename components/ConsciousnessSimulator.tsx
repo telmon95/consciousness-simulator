@@ -924,7 +924,7 @@ export default function ConsciousnessSimulator({ sessionId, readOnly = false }: 
       {hoveredThought && (
         <div
           ref={tooltipRef}
-          className="fixed pointer-events-auto z-[60] text-white rounded-2xl border-2 border-yellow-400/60 shadow-[0_0_40px_rgba(250,204,21,0.6)] transition-all duration-300 animate-slide-up backdrop-blur-md" style={{ backgroundColor: '#0f0f0f' }}
+          className="fixed pointer-events-auto z-[60] text-white rounded-2xl border-2 border-yellow-400/60 shadow-[0_0_40px_rgba(250,204,21,0.6)] transition-all duration-300 animate-slide-up backdrop-blur-md"
           style={{ 
             left: `${Math.min(tooltipPosition.x, window.innerWidth - (expandedTooltip ? 620 : 370))}px`,
             top: `${Math.min(tooltipPosition.y, window.innerHeight - 200)}px`,
@@ -933,7 +933,8 @@ export default function ConsciousnessSimulator({ sessionId, readOnly = false }: 
             visibility: 'visible',
             width: expandedTooltip ? '600px' : '350px',
             maxHeight: expandedTooltip ? '70vh' : '500px',
-            overflowY: 'auto'
+            overflowY: 'auto',
+            backgroundColor: '#0f0f0f'
           }}
           onMouseEnter={() => setExpandedTooltip(true)}
           onMouseLeave={() => {
